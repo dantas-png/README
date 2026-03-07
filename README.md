@@ -6,17 +6,16 @@ console.log('Hello World');
 </head>
 
 <div>
-  <a href="https://www.instagram.com/carlinhos.jpeg" target="_blank"><img src="https://img.shields.io/badge/-Instagram-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.instagram.com/dantas.png" target="_blank"><img src="https://img.shields.io/badge/-Instagram-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="mailto: jcdantasdasilva@gmail.com"><img src="https://img.shields.io/badge/Gmail-red?style=flat&logo=Gmail&logoColor=white" alt="Gmail" /></a>
-  <a href="https://www.linkedin.com/in/jo%C3%A3o-carlos-dantas-da-silva-539041279/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin&labelColor=blue" alt="Linkedin" /></a>
-  <a href="https://codepen.io/Jo-o-Carlos-Dantas-da-Silva" target="_blank"><img src="https://img.shields.io/badge/-Codepen-black?style=flat&logo=Codepen&logoColor=white" alt="Codepen" /></a>
+  <a href="https://www.linkedin.com/in/jc-dantas/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin&labelColor=blue" alt="Linkedin" /></a>
 </div>
 
 ##
 
 <ul>
-  <li>💻 Futuro Dev</li>
-  <li>🎓 Estudante de Sistemas para Internet</li>
+  <li>💻 Desenvolvedor de Aplicações para Web</li>
+  <li>🎓 CST de Sistemas para Internet</li>
   <li>👨‍💻 HTML, CSS, JavaScript e Python </li>
 </ul>
 
