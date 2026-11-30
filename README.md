@@ -14,9 +14,8 @@ console.log('Hello World');
 ##
 
 <ul>
-  <li>💻 Desenvolvedor de Aplicações para Web</li>
+  <li>💻 Desenvolvedor de Software | Gestão de Projetos Tecnológicos & Automação de Processos</li>
   <li>🎓 CST de Sistemas para Internet</li>
-  <li>👨‍💻 HTML, CSS, JavaScript e Python </li>
 </ul>
 
 ##
